@@ -1,0 +1,158 @@
+[
+  {
+    "id": "general-knowledge",
+    "title": "General Knowledge",
+    "description": "Test your knowledge across a range of everyday topics.",
+    "icon": "🌍",
+    "duration": 20,
+    "questions": [
+      {
+        "id": 1,
+        "text": "What is the capital city of Japan?",
+        "options": ["Beijing", "Seoul", "Tokyo", "Bangkok"]
+      },
+      {
+        "id": 2,
+        "text": "How many continents are there on Earth?",
+        "options": ["5", "6", "7", "8"]
+      },
+      {
+        "id": 3,
+        "text": "Which planet is known as the Red Planet?",
+        "options": ["Venus", "Mars", "Jupiter", "Saturn"]
+      },
+      {
+        "id": 4,
+        "text": "What is the largest ocean on Earth?",
+        "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"]
+      },
+      {
+        "id": 5,
+        "text": "Who painted the Mona Lisa?",
+        "options": ["Michelangelo", "Raphael", "Leonardo da Vinci", "Donatello"]
+      }
+    ]
+  },
+  {
+    "id": "science",
+    "title": "Science & Nature",
+    "description": "Explore the wonders of biology, chemistry, and physics.",
+    "icon": "🔬",
+    "duration": 20,
+    "questions": [
+      {
+        "id": 1,
+        "text": "What is the chemical symbol for water?",
+        "options": ["WA", "HO", "H2O", "OHH"]
+      },
+      {
+        "id": 2,
+        "text": "What is the powerhouse of the cell?",
+        "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi apparatus"]
+      },
+      {
+        "id": 3,
+        "text": "How many bones are in the adult human body?",
+        "options": ["196", "206", "216", "226"]
+      },
+      {
+        "id": 4,
+        "text": "What gas do plants absorb during photosynthesis?",
+        "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"]
+      },
+      {
+        "id": 5,
+        "text": "What is the speed of light (approximately)?",
+        "options": ["150,000 km/s", "200,000 km/s", "300,000 km/s", "400,000 km/s"]
+      }
+    ]
+  },
+  {
+    "id": "technology",
+    "title": "Technology",
+    "description": "How well do you know the world of computers and the web?",
+    "icon": "💻",
+    "duration": 20,
+    "questions": [
+      {
+        "id": 1,
+        "text": "What does 'HTTP' stand for?",
+        "options": [
+          "HyperText Transfer Protocol",
+          "High Transfer Text Protocol",
+          "HyperText Transmission Program",
+          "Hosted Text Transfer Protocol"
+        ]
+      },
+      {
+        "id": 2,
+        "text": "Which programming language is primarily used for web styling?",
+        "options": ["JavaScript", "Python", "CSS", "Ruby"]
+      },
+      {
+        "id": 3,
+        "text": "What does 'CPU' stand for?",
+        "options": [
+          "Central Processing Unit",
+          "Computer Personal Unit",
+          "Central Program Utility",
+          "Core Processing Unit"
+        ]
+      },
+      {
+        "id": 4,
+        "text": "Which company created the JavaScript programming language?",
+        "options": ["Microsoft", "Google", "Netscape", "Apple"]
+      },
+      {
+        "id": 5,
+        "text": "What does 'RAM' stand for?",
+        "options": [
+          "Readily Accessed Memory",
+          "Random Access Memory",
+          "Read Access Module",
+          "Rapid Array Memory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "title": "World History",
+    "description": "Journey through the defining moments of human civilisation.",
+    "icon": "📜",
+    "duration": 20,
+    "questions": [
+      {
+        "id": 1,
+        "text": "In what year did World War II end?",
+        "options": ["1943", "1944", "1945", "1946"]
+      },
+      {
+        "id": 2,
+        "text": "Which ancient wonder was located in Alexandria, Egypt?",
+        "options": [
+          "The Colossus of Rhodes",
+          "The Lighthouse of Alexandria",
+          "The Hanging Gardens",
+          "The Temple of Artemis"
+        ]
+      },
+      {
+        "id": 3,
+        "text": "Who was the first person to walk on the Moon?",
+        "options": ["Buzz Aldrin", "Yuri Gagarin", "Neil Armstrong", "John Glenn"]
+      },
+      {
+        "id": 4,
+        "text": "The French Revolution began in which year?",
+        "options": ["1776", "1789", "1799", "1804"]
+      },
+      {
+        "id": 5,
+        "text": "Which empire was ruled by Julius Caesar?",
+        "options": ["Greek Empire", "Ottoman Empire", "Roman Empire", "Persian Empire"]
+      }
+    ]
+  }
+]

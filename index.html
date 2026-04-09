@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizLab — Test Your Knowledge</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Quiz<span>Lab</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-label">Knowledge Platform</div>
+        <h1>Test what you<br><em>actually</em> know.</h1>
+        <p class="hero-sub">
+          Choose a category, answer every question, and get your score instantly.
+          No sign-up. No waiting. Just knowledge.
+        </p>
+      </div>
+    </section>
+
+    <section style="padding-bottom: 80px;">
+      <div class="container">
+        <div class="section-header">
+          <h2>Choose a Quiz</h2>
+        </div>
+
+        <div id="quiz-grid" class="quiz-grid">
+          <div class="loading">
+            <div class="spinner"></div>
+            <span>Loading quizzes…</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const LETTERS = ['A','B','C','D'];
+
+    async function loadQuizzes() {
+      const grid = document.getElementById('quiz-grid');
+      try {
+        const res = await fetch('/api/quizzes');
+        const { data } = await res.json();
+
+        grid.innerHTML = data.map(quiz => `
+          <a class="quiz-card" href="/quiz?id=${quiz.id}">
+            <div class="card-top">
+              <span class="card-icon">${quiz.icon}</span>
+              <div class="card-meta">
+                <span class="badge">${quiz.questionCount} Qs</span>
+                <span class="badge">${quiz.duration}s each</span>
+              </div>
+            </div>
+            <div class="card-title">${quiz.title}</div>
+            <div class="card-desc">${quiz.description}</div>
+            <div class="card-footer">
+              <div class="card-stats">
+                <span class="stat"><strong>${quiz.questionCount}</strong> questions</span>
+                <span class="stat"><strong>${quiz.duration}s</strong> per question</span>
+              </div>
+              <div class="card-arrow">→</div>
+            </div>
+          </a>
+        `).join('');
+      } catch (err) {
+        grid.innerHTML = `
+          <div class="error-state">
+            <h2>Couldn't load quizzes</h2>
+            <p>Make sure the server is running at localhost:3000</p>
+          </div>`;
+      }
+    }
+
+    loadQuizzes();
+  </script>
+</body>
+</html>

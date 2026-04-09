@@ -1,0 +1,30 @@
+{
+  "general-knowledge": {
+    "1": "Tokyo",
+    "2": "7",
+    "3": "Mars",
+    "4": "Pacific Ocean",
+    "5": "Leonardo da Vinci"
+  },
+  "science": {
+    "1": "H2O",
+    "2": "Mitochondria",
+    "3": "206",
+    "4": "Carbon dioxide",
+    "5": "300,000 km/s"
+  },
+  "technology": {
+    "1": "HyperText Transfer Protocol",
+    "2": "CSS",
+    "3": "Central Processing Unit",
+    "4": "Netscape",
+    "5": "Random Access Memory"
+  },
+  "history": {
+    "1": "1945",
+    "2": "The Lighthouse of Alexandria",
+    "3": "Neil Armstrong",
+    "4": "1789",
+    "5": "Roman Empire"
+  }
+}
